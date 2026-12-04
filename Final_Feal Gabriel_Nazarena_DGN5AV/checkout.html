@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finalizar Compra - Lollapalooza 2020</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header class="barra-navegacion">
+        <div class="logo">
+            <a href="index.html"><img src="logo-lollapalooza-2.png" alt="Logo de Lollapalooza Argentina"></a>
+        </div>
+
+        <input type="checkbox" id="menu-hamburguesa" class="check-menu">
+        <label for="menu-hamburguesa" class="icono-hamburguesa">&#9776;</label>
+
+        <nav class="menu">
+            <a href="index.html#lineup" class="botón-nav">Line Up</a>
+            <a href="index.html#informacion" class="botón-nav">Información</a>
+            <a href="index.html#galeria" class="botón-nav">Galería</a>
+            <a href="index.html#como-llegar" class="botón-nav">Ubicación</a>
+            <a href="index.html#faq" class="botón-nav">Preguntas Frecuentes</a>
+            <a href="index.html#contacto" class="botón-nav">Contacto</a>
+            <a href="tienda.html" class="botón-nav">Lolla Merch</a>
+            <a href="carrito.html" class="botón-nav">Carrito</a>
+            <a href="historial.html" class="botón-nav">Historial</a>
+        </nav>
+    </header>
+
+    <section class="seccion-datos">
+        <div class="contenedor-compra">
+            <h2>Finalizá tu compra</h2>
+            <form class="formulario-compra">
+                <div class="fila-doble">
+                    <input type="text" placeholder="Nombre" required>
+                    <input type="text" placeholder="Apellido" required>
+                </div>
+                <div class="fila-doble">
+                    <input type="email" placeholder="Correo electrónico" required>
+                    <input type="tel" placeholder="Teléfono" required>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <section class="seccion-envio">
+        <div class="contenedor-compra">
+            <h2>Envío</h2>
+            <form class="formulario-compra">
+                <div class="fila-doble">
+                    <input type="text" placeholder="Dirección" required>
+                    <input type="text" placeholder="Código Postal" required>
+                </div>
+                <div class="fila-doble">
+                    <input type="text" placeholder="Ciudad / Localidad" required>
+                    <input type="text" placeholder="Provincia" required>
+                </div>
+                <p class="parrafo">*Recibirás tu compra dentro de 48hs hábiles. </p>
+            </form>
+        </div>
+    </section>
+
+    <section class="seccion-pago">
+        <div class="contenedor-compra">
+            <h2>Método de pago</h2>
+            <div class="opciones-pago">
+                <label><input type="radio" name="metodo" checked> Tarjeta de débito</label>
+                <label><input type="radio" name="metodo"> Tarjeta de crédito</label>
+            </div>
+
+            <form class="formulario-compra">
+                <label>Datos de la tarjeta</label>
+                <input type="text" placeholder="Número de tarjeta" required>
+                <input type="text" placeholder="Nombre completo (igual que en la tarjeta)" required>
+                <div class="fila-doble">
+                    <input type="text" placeholder="Vencimiento (MM/AA)" required>
+                    <input type="text" placeholder="Código de seguridad (CVV)" required>
+                </div>
+            </form>
+
+            <div class="resumen-compra">
+                <h3>Resumen de compra</h3>
+                <div id="items-resumen"></div>
+                <div class="fila-resumen total-resumen">
+                    <span>Total:</span>
+                    <strong id="total-resumen">$0</strong>
+                </div>
+                <a href="confirmacion.html" class="botón-negro" id="btn-confirmar-pedido">Confirmar pedido</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-contacto">
+        <div class="contenedor-footer">
+            <h2>Contacto Oficial</h2>
+            <p><strong>Organiza:</strong> DF Entertainment / Lollapalooza Argentina</p>
+            <p><strong>Consultas Generales:</strong> info@lollapaloozaar.com</p>
+            <p><strong>Prensa y Acreditaciones:</strong> prensalollapalooza@dfentertainment.com</p>
+            <p><strong>Sponsors y Comercial:</strong> comercial@lollapaloozaar.com</p>
+            <p><strong>Ubicación del Evento:</strong> Hipódromo de San Isidro (Av. Bernabé Márquez 700, Buenos Aires, Argentina)</p>
+        </div>
+    </footer>
+<script src="script.js"></script>
+
+</body>
+</html>

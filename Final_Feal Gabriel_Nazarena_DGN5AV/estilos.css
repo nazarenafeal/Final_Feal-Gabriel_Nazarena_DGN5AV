@@ -1,0 +1,1038 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+body {
+    background-color: #f4f4f4;
+    overflow-x: hidden;
+    width: 100%;
+}
+
+.oculto {
+    display: none !important;
+}
+
+.barra-navegacion {
+    background-color: #9283d2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    position: relative;
+}
+
+.logo img {
+    height: 40px;
+    width: auto;
+}
+
+.check-menu {
+    display: none;
+}
+
+.icono-hamburguesa {
+    display: none;
+    font-size: 2rem;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.menu {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.botón-nav {
+    background-color: #000000;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 8px 10px;
+    font-weight: bold;
+    font-size: 0.78rem;
+    border-radius: 4px;
+    transition: background-color 0.2s ease;
+    white-space: nowrap;
+}
+
+.botón-nav:hover {
+    background-color: #333333;
+}
+
+.banner-section {
+    background-color: #000000;
+    padding: 30px 40px;
+}
+
+.contenedor-banner {
+    display: flex;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    align-items: center;
+}
+
+.banner-izq {
+    flex: 1;
+    width: 50%;
+}
+
+.img-banner-izq {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.banner-der-tarjeta {
+    flex: 1;
+    width: 50%;
+    height: 280px;
+    padding: 30px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    text-align: left;
+    color: #ffffff;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url('lolla-banner-2.jpg');
+    background-size: cover;
+    background-position: center;
+    border-radius: 4px;
+}
+
+.banner-der-tarjeta h1 {
+    font-size: 1.75rem;
+    color: #ffffff;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.banner-der-tarjeta p {
+    font-size: 0.875rem;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+.botón-banner {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #000000;
+    padding: 10px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.875rem;
+    border-radius: 4px;
+    transition: background-color 0.2s ease;
+}
+
+.botón-banner:hover {
+    background-color: #9283d2;
+    color: #ffffff;
+}
+
+.seccion-lineup {
+    background-color: #f7eb82;
+    padding: 40px 20px;
+}
+
+.encabezado-seccion {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.encabezado-seccion h2 {
+    font-size: 1.75rem;
+    color: #000000;
+    margin-bottom: 5px;
+}
+
+.encabezado-seccion p {
+    font-size: 0.9375rem;
+    color: #333333;
+}
+
+.grid-lineup {
+    display: flex;
+    gap: 15px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.tarjeta-lineup {
+    flex: 1;
+}
+
+.tarjeta-lineup img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border: 3px solid #000000;
+    border-radius: 4px 4px 0 0;
+}
+
+.etiqueta-dia {
+    background-color: #000000;
+    color: #ffffff;
+    text-align: center;
+    padding: 10px 5px;
+    font-weight: bold;
+    font-size: 0.875rem;
+    border: 3px solid #000000;
+    border-top: none;
+    border-radius: 0 0 4px 4px;
+}
+
+.seccion-tarjetas {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('lolla-gente.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 50px 40px;
+}
+
+.contenedor-tarjetas {
+    display: flex;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.tarjeta-info {
+    flex: 1;
+    background-color:(0, 0, 0, 0.85);
+    border: 2px solid #ffffff;
+    padding: 20px;
+    border-radius: 6px;
+    color: #ffffff;
+}
+
+.encabezado-tarjeta {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.tarjeta-info img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 2px solid #ffffff;
+    flex-shrink: 0;
+}
+
+.tarjeta-info h3 {
+    font-size: 1.125rem;
+    color: #ffffff;
+}
+
+.tarjeta-info p {
+    font-size: 0.875rem;
+    line-height: 1.4;
+    color: #dddddd;
+}
+
+.seccion-galeria {
+    background-color: #f7eb82;
+    padding: 40px 20px;
+}
+
+.grid-galeria-fotos {
+    display: flex;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.grid-galeria-fotos img {
+    flex: 1;
+    width: 30%;
+    height: 250px;
+    object-fit: cover;
+    border: 3px solid #000000;
+    border-radius: 4px;
+}
+
+.seccion-llegar {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 40px;
+}
+
+.contenedor-llegar {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.texto-llegar, .mapa-llegar {
+    flex: 1;
+}
+
+.texto-llegar h2 {
+    font-size: 1.625rem;
+    margin-bottom: 15px;
+}
+
+.texto-llegar p {
+    margin-bottom: 8px;
+    font-size: 0.875rem;
+    color: #dddddd;
+}
+
+.mapa-llegar {
+    border: 2px solid #ffffff;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.seccion-faq-formulario {
+    background-color: #f7eb82;
+    padding: 40px;
+}
+
+.contenedor-faq-formulario {
+    display: flex;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.bloque-faq, .bloque-formulario {
+    flex: 1;
+}
+
+.bloque-faq h2, .bloque-formulario h2 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: #000000;
+}
+
+.caja-faq {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    font-size: 0.8125rem;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.fila-doble {
+    display: flex;
+    gap: 10px;
+}
+
+.fila-doble input {
+    flex: 1;
+}
+
+.formulario input, .formulario textarea {
+    padding: 10px;
+    border: 2px solid #000000;
+    border-radius: 4px;
+    font-size: 0.8125rem;
+    background-color: #ffffff;
+    width: 100%;
+}
+
+.botón-enviar {
+    background-color: #000000;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    cursor: pointer;
+    align-self: flex-start;
+    border-radius: 4px;
+    transition: background-color 0.2s ease;
+}
+
+.botón-enviar:hover {
+    background-color: #9283d2;
+}
+
+.banner-productos {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url('lolla-banner.jfif');
+    background-size: cover;
+    background-position: center;
+    padding: 60px 40px;
+    text-align: center;
+    color: #ffffff;
+}
+
+.texto-banner-productos {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.texto-banner-productos h2 {
+    font-size: 1.75rem;
+    margin-bottom: 10px;
+}
+
+.texto-banner-productos p {
+    font-size: 0.9375rem;
+    line-height: 1.5;
+}
+
+.seccion-tienda {
+    background-color: #f7eb82;
+    padding: 40px;
+}
+
+.contenedor-merch {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.carrusel-productos {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.flecha-carrusel {
+    background: none;
+    border: none;
+    font-size: 2.2rem;
+    font-weight: bold;
+    color: #000000;
+    cursor: pointer;
+    padding: 5px 10px;
+    transition: color 0.2s ease;
+    flex-shrink: 0;
+}
+
+.flecha-carrusel:hover {
+    color: #9283d2;
+}
+
+.grid-productos {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 20px;
+    flex: 1;
+}
+
+.tarjeta-producto {
+    flex: 1 1 33.33%;
+    min-width: 0;
+    background-color: #ffffff;
+    border: 3px solid #000000;
+    border-radius: 6px;
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.tarjeta-producto img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    border: 2px solid #000000;
+}
+
+.tarjeta-producto h3 {
+    font-size: 1.125rem;
+    margin-bottom: 5px;
+    color: #000000;
+}
+
+.precio {
+    font-size: 1rem;
+    font-weight: bold;
+    color: #333333;
+    margin-bottom: 15px;
+}
+
+.botón-producto {
+    display: block;
+    background-color: #000000;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px;
+    font-weight: bold;
+    font-size: 0.875rem;
+    border-radius: 4px;
+    transition: background-color 0.2s ease;
+}
+
+.botón-producto:hover {
+    background-color: #9283d2;
+}
+
+.contenedor-compra {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.seccion-carrito {
+    background-color: #f7eb82;
+    padding: 50px 40px;
+}
+
+.seccion-carrito h2 {
+    text-align: center;
+    font-size: 1.625rem;
+    margin-bottom: 25px;
+    color: #000000;
+}
+
+.caja-carrito {
+    background-color: #ffffff;
+    border: 3px solid #000000;
+    border-radius: 6px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.caja-carrito img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 4px;
+    border: 2px solid #000000;
+}
+
+.detalle-carrito {
+    flex: 1;
+}
+
+.detalle-carrito h3 {
+    font-size: 1.125rem;
+    margin-bottom: 8px;
+}
+
+.cantidad-carrito {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background-color: #ffffff;
+    border: 2px solid #000000;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 0.875rem;
+}
+
+.btn-cant {
+    background: none;
+    border: none;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    padding: 0 4px;
+}
+
+.acciones-carrito {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+}
+
+.icono-borrar {
+    background: none;
+    border: none;
+    font-size: 1.25rem;
+    cursor: pointer;
+}
+
+.precio-carrito {
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+.carrito-vacio {
+    text-align: center;
+    font-size: 1.125rem;
+    font-weight: bold;
+    padding: 20px;
+    background-color: #ffffff;
+    border: 3px solid #000000;
+    border-radius: 6px;
+}
+
+.seccion-total {
+    background-color: #9283d2;
+    padding: 40px;
+    color: #ffffff;
+}
+
+.fila-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    font-size: 1.375rem;
+}
+
+.aviso-envio {
+    background-color: #ffffff;
+    color: #000000;
+    text-align: center;
+    padding: 12px;
+    font-weight: bold;
+    font-size: 0.9375rem;
+    border-radius: 4px;
+    border: 2px solid #000000;
+}
+
+.botón-negro {
+    display: inline-block;
+    background-color: #000000;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 25px;
+    font-weight: bold;
+    font-size: 0.875rem;
+    border-radius: 4px;
+    text-align: center;
+    transition: background-color 0.2s ease;
+}
+
+.botón-negro:hover {
+    background-color: #333333;
+}
+
+.seccion-datos {
+    background-color: #9283d2;
+    padding: 40px;
+}
+
+.seccion-datos h2 {
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 20px;
+    font-size: 1.625rem;
+}
+
+.seccion-envio {
+    background-color: #f7eb82;
+    padding: 40px;
+}
+
+.seccion-envio h2 {
+    text-align: center;
+    color: #000000;
+    margin-bottom: 20px;
+    font-size: 1.625rem;
+}
+.parrafo {text-align: center ;}
+
+.seccion-pago {
+    background-color: #9283d2;
+    padding: 40px;
+    color: #ffffff;
+}
+
+.seccion-pago h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1.625rem;
+}
+
+.opciones-pago {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 20px;
+    font-weight: bold;
+    font-size: 0.9375rem;
+}
+
+.formulario-compra {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.formulario-compra label {
+    font-weight: bold;
+    font-size: 0.9375rem;
+}
+
+.formulario-compra input {
+    padding: 12px;
+    border: 2px solid #000000;
+    border-radius: 4px;
+    font-size: 0.875rem;
+    width: 100%;
+    background-color: #ffffff;
+}
+
+.resumen-compra {
+    background-color: #ffffff;
+    color: #000000;
+    border: 3px solid #000000;
+    border-radius: 6px;
+    padding: 25px;
+    margin-top: 25px;
+}
+
+.resumen-compra h3 {
+    font-size: 1.125rem;
+    margin-bottom: 12px;
+    border-bottom: 2px solid #000000;
+    padding-bottom: 8px;
+}
+
+.fila-resumen {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 0.9375rem;
+}
+
+.total-resumen {
+    font-size: 1.125rem;
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 2px solid #000000;
+}
+
+.resumen-compra .botón-negro {
+    width: 100%;
+    margin-top: 15px;
+}
+
+.seccion-confirmacion {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('poster-lolla.png');
+    background-size: cover;
+    background-position: center;
+    padding: 70px 40px;
+}
+
+.texto-confirmacion {
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 25px;
+}
+
+.texto-confirmacion h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.texto-confirmacion p {
+    font-size: 1rem;
+}
+
+.seccion-historial {
+    background-color: #9283d2;
+    padding: 60px 40px;
+}
+
+.seccion-historial h2 {
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 25px;
+    font-size: 1.625rem;
+}
+
+.caja-historial {
+    background-color: #ffffff;
+    border: 3px solid #000000;
+    border-radius: 6px;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.caja-historial h3 {
+    font-size: 1.125rem;
+    margin-bottom: 5px;
+}
+
+.caja-historial p {
+    font-size: 0.875rem;
+    color: #444444;
+}
+
+.caja-historial img {
+    width: 65px;
+    height: 65px;
+    object-fit: cover;
+    border-radius: 4px;
+    border: 2px solid #000000;
+}
+
+.footer-contacto {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 35px 40px;
+    border-bottom: 15px solid #f7eb82;
+}
+
+.contenedor-footer {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.contenedor-footer h2 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: #ffffff;
+}
+
+.contenedor-footer p {
+    font-size: 0.875rem;
+    margin-bottom: 8px;
+    color: #dddddd;
+    line-height: 1.5;
+}
+
+.contenedor-footer strong {
+    color: #ffffff;
+}
+
+@media (max-width: 1100px) {
+    .barra-navegacion {
+        padding: 15px 25px;
+    }
+
+    .icono-hamburguesa {
+        display: block;
+    }
+
+    .menu {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background-color: #9283d2;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        padding: 15px 25px;
+        border-top: 2px solid #000000;
+        border-bottom: 3px solid #000000;
+        z-index: 100;
+    }
+
+    .check-menu:checked ~ .menu {
+        display: flex;
+    }
+
+    .botón-nav {
+        text-align: center;
+    }
+}
+
+@media (max-width: 992px) {
+    .contenedor-banner {
+        flex-direction: column;
+    }
+
+    .banner-izq, .banner-der-tarjeta {
+        width: 100%;
+        height: auto;
+    }
+
+    .grid-lineup {
+        flex-wrap: wrap;
+    }
+
+    .tarjeta-lineup {
+        flex: 1 1 calc(50% - 15px);
+    }
+
+    .contenedor-tarjetas {
+        flex-wrap: wrap;
+    }
+
+    .tarjeta-info {
+        flex: 1 1 calc(50% - 20px);
+    }
+
+    .contenedor-llegar, .contenedor-faq-formulario {
+        flex-direction: column;
+    }
+
+    .texto-llegar, .mapa-llegar, .bloque-faq, .bloque-formulario {
+        width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    .barra-navegacion {
+        padding: 15px 20px;
+    }
+
+    .banner-section, .seccion-tarjetas, .seccion-tienda, .seccion-carrito, .seccion-total, .seccion-datos, .seccion-envio, .seccion-pago, .seccion-confirmacion, .seccion-historial, .seccion-llegar, .seccion-faq-formulario, .footer-contacto {
+        padding: 25px 15px;
+    }
+
+    .banner-der-tarjeta {
+        padding: 25px 20px;
+    }
+
+    .banner-der-tarjeta h1 {
+        font-size: 1.4rem;
+    }
+
+    .tarjeta-lineup {
+        flex: 1 1 calc(50% - 10px);
+    }
+
+    .tarjeta-lineup img {
+        height: 240px;
+    }
+
+    .tarjeta-info {
+        flex: 1 1 100%;
+    }
+
+    .carrusel-productos {
+        gap: 6px;
+    }
+
+    .flecha-carrusel {
+        font-size: 1.4rem;
+        padding: 2px 4px;
+    }
+
+    .grid-productos {
+        flex-wrap: nowrap;
+        gap: 8px;
+    }
+
+    .tarjeta-producto {
+        flex: 1 1 33.33%;
+        padding: 8px 6px;
+        border-width: 2px;
+    }
+
+    .tarjeta-producto img {
+        height: 95px;
+        margin-bottom: 8px;
+        border-width: 1px;
+    }
+
+    .tarjeta-producto h3 {
+        font-size: 0.72rem;
+    }
+
+    .precio {
+        font-size: 0.7rem;
+        margin-bottom: 8px;
+    }
+
+    .botón-producto {
+        font-size: 0.65rem;
+        padding: 6px 4px;
+    }
+
+    .grid-galeria-fotos {
+        flex-direction: column;
+    }
+
+    .grid-galeria-fotos img {
+        width: 100%;
+        height: 200px;
+    }
+
+    .fila-doble {
+        flex-direction: column;
+    }
+
+    .opciones-pago {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .fila-total {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+}
+
+.seccion-contador {
+    background-color: #9283d2;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.seccion-contador .encabezado-seccion {
+    margin-bottom: 0;
+}
+
+.seccion-contador h2,
+.seccion-contador p {
+    color: #ffffff;
+}
+
+#countdown {
+    margin-top: 15px;
+    font-family: Arial, sans-serif;
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+
+.detalle-historial {
+    flex: 1;
+}
+
+.estado-pedido {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 6px 12px;
+    border: 2px solid #000000;
+    border-radius: 4px;
+    font-weight: bold;
+    color: #000000 !important;
+}
+
+.estado-pedido.entregado {
+    background-color: #b8e3b5;
+}
+
+.estado-pedido.en-camino {
+    background-color: #f7eb82;
+}
+
+@media (max-width: 600px) {
+    .caja-historial {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .caja-historial img {
+        width: 90px;
+        height: 90px;
+    }
+}

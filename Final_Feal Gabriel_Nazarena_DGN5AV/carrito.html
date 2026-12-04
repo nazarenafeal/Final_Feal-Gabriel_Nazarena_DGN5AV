@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Carrito - Lollapalooza 2020</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header class="barra-navegacion">
+        <div class="logo">
+            <a href="index.html"><img src="logo-lollapalooza-2.png" alt="Logo de Lollapalooza Argentina"></a>
+        </div>
+
+        <input type="checkbox" id="menu-hamburguesa" class="check-menu">
+        <label for="menu-hamburguesa" class="icono-hamburguesa">&#9776;</label>
+
+        <nav class="menu">
+            <a href="index.html#lineup" class="botón-nav">Line Up</a>
+            <a href="index.html#informacion" class="botón-nav">Información</a>
+            <a href="index.html#galeria" class="botón-nav">Galería</a>
+            <a href="index.html#como-llegar" class="botón-nav">Ubicación</a>
+            <a href="index.html#faq" class="botón-nav">Preguntas Frecuentes</a>
+            <a href="index.html#contacto" class="botón-nav">Contacto</a>
+            <a href="tienda.html" class="botón-nav">Lolla Merch</a>
+            <a href="carrito.html" class="botón-nav">Carrito</a>
+            <a href="historial.html" class="botón-nav">Historial</a>
+        </nav>
+    </header>
+
+    <section class="seccion-carrito">
+        <div class="contenedor-compra">
+            <h2>Mi carrito de compras</h2>
+            <div id="lista-carrito"></div>
+            <p class="carrito-vacio oculto" id="mensaje-vacio">Tu carrito está vacío.</p>
+        </div>
+    </section>
+
+    <section class="seccion-total">
+        <div class="contenedor-compra">
+            <div class="fila-total">
+                <span>Total: <strong id="total-carrito">$0</strong></span>
+                <a href="checkout.html" class="botón-negro" id="btn-iniciar-compra">Iniciar compra</a>
+            </div>
+            <div class="aviso-envio" id="aviso-envio">
+                Envío Gratis hasta el 15/12
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-contacto">
+        <div class="contenedor-footer">
+            <h2>Contacto Oficial</h2>
+            <p><strong>Organiza:</strong> DF Entertainment / Lollapalooza Argentina</p>
+            <p><strong>Consultas Generales:</strong> info@lollapaloozaar.com</p>
+            <p><strong>Prensa y Acreditaciones:</strong> prensalollapalooza@dfentertainment.com</p>
+            <p><strong>Sponsors y Comercial:</strong> comercial@lollapaloozaar.com</p>
+            <p><strong>Ubicación del Evento:</strong> Hipódromo de San Isidro (Av. Bernabé Márquez 700, Buenos Aires, Argentina)</p>
+        </div>
+    </footer>
+<script src="script.js"></script>
+
+</body>
+</html>
